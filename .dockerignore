@@ -1,0 +1,12 @@
+.git
+.gitignore
+tmp
+backend.log
+backend-error.log
+frontend/.dart_tool
+frontend/.idea
+frontend/build
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/.metadata

@@ -1,0 +1,14 @@
+{
+  "workspace": "C:\\Users\\zb77377\\Documents\\Codex\\2026-04-27\\make-an-app-frontend-flutter-and\\tmp\\presentations\\skillswap-presentation-deliverable",
+  "pptx": "C:\\Users\\zb77377\\Documents\\Codex\\2026-04-27\\make-an-app-frontend-flutter-and\\tmp\\presentations\\skillswap-presentation-deliverable\\output\\output.pptx",
+  "failures": [],
+  "warnings": [],
+  "checks": {
+    "slide_count": 10,
+    "media_count": 0,
+    "placeholder_slides": [],
+    "output_entries": [
+      "output.pptx"
+    ]
+  }
+}

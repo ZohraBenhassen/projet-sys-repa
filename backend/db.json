@@ -1,0 +1,496 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Zohra Ben Hassen",
+      "email": "zohra@skillswap.app",
+      "password": "zohra123",
+      "location": "Centre-ville de Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Je peux enseigner l anglais et aider sur les outils numeriques du quotidien.",
+      "avatarColor": "#E76F51",
+      "offeredSkills": [
+        "Anglais",
+        "Excel",
+        "Tableaux de bord"
+      ],
+      "wantedSkills": [
+        "Conversation francaise",
+        "Prise de parole"
+      ],
+      "timeCredits": 14
+    },
+    {
+      "id": "u2",
+      "name": "Samir Ben Salah",
+      "email": "samir@skillswap.app",
+      "password": "samir123",
+      "location": "La Marsa",
+      "lat": 36.8782,
+      "lng": 10.3247,
+      "bio": "Prof d anglais qui veut progresser en analyse de donnees.",
+      "avatarColor": "#2A9D8F",
+      "offeredSkills": [
+        "Anglais",
+        "Preparation CV"
+      ],
+      "wantedSkills": [
+        "Excel",
+        "Power BI"
+      ],
+      "timeCredits": 8
+    },
+    {
+      "id": "u3",
+      "name": "Leila Haddad",
+      "email": "leila@skillswap.app",
+      "password": "leila123",
+      "location": "Sidi Bou Said",
+      "lat": 36.8687,
+      "lng": 10.3417,
+      "bio": "Designer UX qui echange des retours produit contre des cours de langue.",
+      "avatarColor": "#264653",
+      "offeredSkills": [
+        "Figma",
+        "Critique UI",
+        "Portfolio"
+      ],
+      "wantedSkills": [
+        "Anglais",
+        "Excel"
+      ],
+      "timeCredits": 21
+    },
+    {
+      "id": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "name": "wafa",
+      "email": "wafa@gmail.com",
+      "password": "wafa123",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "français"
+      ],
+      "wantedSkills": [
+        "english"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_31e84f03-98a8-4f7a-a673-a952e0735dca",
+      "name": "test",
+      "email": "test@gmail.com",
+      "password": "test123",
+      "location": "kebili",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "arabic"
+      ],
+      "wantedSkills": [
+        "anglai"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_45dac2c4-ddc1-4bc9-8a00-ac62de5e1bf9",
+      "name": "test1",
+      "email": "test1@skillswap.app",
+      "password": "test123",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "math"
+      ],
+      "wantedSkills": [
+        "anglais"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_7344dec7-b058-4c99-b3b9-b120c0551a0e",
+      "name": "siwar",
+      "email": "siwar@skillswap.app",
+      "password": "simar123",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "excel"
+      ],
+      "wantedSkills": [
+        "anglais"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+      "name": "mohamed mohamed",
+      "email": "mohamed@skillswap.app",
+      "password": "moh123",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "math"
+      ],
+      "wantedSkills": [
+        "français"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_c0e2b30b-f06a-4c63-8a60-d48a185085d1",
+      "name": "test2",
+      "email": "test2@skillswap.app",
+      "password": "0123abc4d",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "français"
+      ],
+      "wantedSkills": [
+        "anglais"
+      ],
+      "timeCredits": 5
+    },
+    {
+      "id": "u_f57656de-d15c-4dd0-8648-1fff54c8e901",
+      "name": "test",
+      "email": "test@skillswap.app",
+      "password": "test123",
+      "location": "Tunis",
+      "lat": 36.8065,
+      "lng": 10.1815,
+      "bio": "Nouveau membre SkillSwap pret a echanger du temps et des competences.",
+      "avatarColor": "#6C8EAD",
+      "offeredSkills": [
+        "anglais"
+      ],
+      "wantedSkills": [
+        "excel"
+      ],
+      "timeCredits": 5
+    }
+  ],
+  "reviews": [
+    {
+      "id": "r_d784a422-98e4-46dd-baaa-e8d02cecf5a5",
+      "userId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+      "authorId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+      "rating": 4,
+      "comment": "very good teacher",
+      "skill": "General",
+      "createdAt": "2026-05-03T02:24:22.428Z"
+    },
+    {
+      "id": "r_3d49429c-c795-4dbc-99b5-55b50b1e4e11",
+      "userId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "authorId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "rating": 1,
+      "comment": "test",
+      "skill": "very bad teacher",
+      "createdAt": "2026-04-27T16:10:42.790Z"
+    },
+    {
+      "id": "r1",
+      "userId": "u1",
+      "authorId": "u2",
+      "rating": 5,
+      "comment": "Explications claires sur Excel et bons exercices apres la session.",
+      "skill": "Excel",
+      "createdAt": "2026-04-22T14:00:00Z"
+    },
+    {
+      "id": "r2",
+      "userId": "u1",
+      "authorId": "u3",
+      "rating": 4,
+      "comment": "Super session sur les tableaux de bord. J ai recupere un modele utile.",
+      "skill": "Tableaux de bord",
+      "createdAt": "2026-04-19T11:30:00Z"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "s_5a6a79ff-1b56-43a4-99b0-cef2c14bf86a",
+      "requesterId": "u_c0e2b30b-f06a-4c63-8a60-d48a185085d1",
+      "partnerId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+      "title": "français contre Coaching",
+      "offerSkill": "français",
+      "wantSkill": "Coaching",
+      "mode": "Chat",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-05-05T03:27:14.616",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": ""
+    },
+    {
+      "id": "s_191e2422-5070-451d-9d44-bacff01cb51f",
+      "requesterId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+      "partnerId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "title": "Accompagnement contre français",
+      "offerSkill": "Accompagnement",
+      "wantSkill": "français",
+      "mode": "Chat",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-05-05T03:23:15.139",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": ""
+    },
+    {
+      "id": "s_78879bb6-a966-47dd-9692-2d4eee7910a0",
+      "requesterId": "u_7344dec7-b058-4c99-b3b9-b120c0551a0e",
+      "partnerId": "u1",
+      "title": "Accompagnement contre Coaching",
+      "offerSkill": "Accompagnement",
+      "wantSkill": "Coaching",
+      "mode": "Chat",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-05-05T03:18:35.960",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": ""
+    },
+    {
+      "id": "s_f1cfc6b8-0d52-4ae3-b046-aaa8d79cf168",
+      "requesterId": "u1",
+      "partnerId": "u3",
+      "title": "Anglais contre Coaching",
+      "offerSkill": "Anglais",
+      "wantSkill": "Coaching",
+      "mode": "Chat",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-05-02T13:27:29.094",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": ""
+    },
+    {
+      "id": "s_7bf99bc7-3fec-41e3-9685-6a96a9b2c8d1",
+      "requesterId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "partnerId": "u1",
+      "title": "Accompagnement contre Coaching",
+      "offerSkill": "Accompagnement",
+      "wantSkill": "Coaching",
+      "mode": "Visio",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-04-29T17:11:38.211",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": "https://skillswap.local/room/c31d7e5f"
+    },
+    {
+      "id": "s_52ea6b4d-2162-4ab4-9927-5bce7f4335e8",
+      "requesterId": "u1",
+      "partnerId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+      "title": "Accompagnement contre Coaching",
+      "offerSkill": "Accompagnement",
+      "wantSkill": "Coaching",
+      "mode": "Chat",
+      "status": "Demande envoyee",
+      "scheduledFor": "2026-04-29T16:52:04.108",
+      "durationMinutes": 45,
+      "creditsDelta": -1,
+      "meetingRoom": ""
+    },
+    {
+      "id": "s1",
+      "requesterId": "u1",
+      "partnerId": "u2",
+      "title": "Excel contre conversation anglaise",
+      "offerSkill": "Excel",
+      "wantSkill": "Anglais",
+      "mode": "Visio",
+      "status": "A venir",
+      "scheduledFor": "2026-04-29T17:30:00Z",
+      "durationMinutes": 60,
+      "creditsDelta": -1,
+      "meetingRoom": "https://skillswap.local/room/excel-anglais"
+    },
+    {
+      "id": "s2",
+      "requesterId": "u3",
+      "partnerId": "u1",
+      "title": "Retour UX contre aide Excel",
+      "offerSkill": "Critique UI",
+      "wantSkill": "Excel",
+      "mode": "Chat",
+      "status": "Terminee",
+      "scheduledFor": "2026-04-24T18:00:00Z",
+      "durationMinutes": 45,
+      "creditsDelta": 2,
+      "meetingRoom": ""
+    }
+  ],
+  "threads": [
+    {
+      "id": "t_0f332c15-4576-4231-8d6d-ed18b5925785",
+      "participants": [
+        "u_c0e2b30b-f06a-4c63-8a60-d48a185085d1",
+        "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607"
+      ],
+      "messages": [
+        {
+          "id": "m_fa784331-e4ca-428b-9702-be7e9d78679f",
+          "senderId": "u_c0e2b30b-f06a-4c63-8a60-d48a185085d1",
+          "body": "Bonjour mohamed mohamed, je propose un echange : français contre Coaching.",
+          "sentAt": "2026-05-03T02:27:14.629Z"
+        }
+      ]
+    },
+    {
+      "id": "t_202886ad-3ca5-4ce4-bc34-47bee193ff31",
+      "participants": [
+        "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+        "u_59ed2aac-87fc-46c6-94ff-11b913893095"
+      ],
+      "messages": [
+        {
+          "id": "m_7f449a8e-0edb-4151-9267-b3eeb71d9c52",
+          "senderId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+          "body": "Bonjour wafa, je propose un echange : Accompagnement contre français.",
+          "sentAt": "2026-05-03T02:23:15.145Z"
+        },
+        {
+          "id": "m_4ceaba28-20fe-4246-8f6e-4c055ab920e0",
+          "senderId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+          "body": "hello wafa",
+          "sentAt": "2026-05-03T02:23:42.159Z"
+        },
+        {
+          "id": "m_84ef21c8-0b4d-4a24-99c5-f08b3b0cc7eb",
+          "senderId": "u_3a1e1386-1c4f-4f8a-ad39-47f299f60607",
+          "body": "im ready when u are",
+          "sentAt": "2026-05-03T02:23:56.387Z"
+        },
+        {
+          "id": "m_d643110b-85d4-4cc1-b57d-41088ca9c917",
+          "senderId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+          "body": "hi mohamed",
+          "sentAt": "2026-05-03T02:25:27.968Z"
+        },
+        {
+          "id": "m_75d095af-4de0-4c19-8f07-2dc0c79173a9",
+          "senderId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+          "body": "how about today at 8pm?",
+          "sentAt": "2026-05-03T02:25:53.024Z"
+        }
+      ]
+    },
+    {
+      "id": "t_ab2075df-a9b1-4c3f-a5a4-5f71a2cfba19",
+      "participants": [
+        "u_7344dec7-b058-4c99-b3b9-b120c0551a0e",
+        "u1"
+      ],
+      "messages": [
+        {
+          "id": "m_7950902a-7962-4791-bdbc-2ed546731840",
+          "senderId": "u_7344dec7-b058-4c99-b3b9-b120c0551a0e",
+          "body": "Bonjour Zohra Ben Hassen, je propose un echange : Accompagnement contre Coaching.",
+          "sentAt": "2026-05-03T02:18:35.968Z"
+        },
+        {
+          "id": "m_8291c12d-ca99-4f5b-b62a-6a41b8782f16",
+          "senderId": "u1",
+          "body": "ok je suis dispo",
+          "sentAt": "2026-05-03T02:19:38.875Z"
+        }
+      ]
+    },
+    {
+      "id": "t_cb442dc3-584b-4b72-abea-3a37bf196a78",
+      "participants": [
+        "u1",
+        "u3"
+      ],
+      "messages": [
+        {
+          "id": "m_5f9f6095-8416-419c-928b-02f746e36de0",
+          "senderId": "u1",
+          "body": "Bonjour Leila Haddad, je propose un echange : Anglais contre Coaching.",
+          "sentAt": "2026-04-30T12:27:29.123Z"
+        },
+        {
+          "id": "m_0a45b9f1-b015-47b0-be73-94f8c11b1f18",
+          "senderId": "u1",
+          "body": "dfghjk",
+          "sentAt": "2026-04-30T12:28:15.956Z"
+        }
+      ]
+    },
+    {
+      "id": "t_983d0c8b-eef7-445e-bfd1-209b0093b85f",
+      "participants": [
+        "u1",
+        "u_59ed2aac-87fc-46c6-94ff-11b913893095"
+      ],
+      "messages": [
+        {
+          "id": "m_6e67f3c3-4687-4344-aace-cf835d6e2184",
+          "senderId": "u1",
+          "body": "Bonjour wafa, je propose un echange : Accompagnement contre Coaching.",
+          "sentAt": "2026-04-27T15:52:04.112Z"
+        },
+        {
+          "id": "m_3caa2070-c1f9-4ad0-bfae-505df946043f",
+          "senderId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+          "body": "test",
+          "sentAt": "2026-04-27T16:11:07.471Z"
+        },
+        {
+          "id": "m_353050c4-0db1-460b-92c2-ef1512d5d369",
+          "senderId": "u_59ed2aac-87fc-46c6-94ff-11b913893095",
+          "body": "Bonjour Zohra Ben Hassen, je propose un echange : Accompagnement contre Coaching.",
+          "sentAt": "2026-04-27T16:11:38.219Z"
+        },
+        {
+          "id": "m_a3621b10-c707-48e0-9ba5-85ceff9d782e",
+          "senderId": "u1",
+          "body": "hello",
+          "sentAt": "2026-04-30T09:40:25.165Z"
+        }
+      ]
+    },
+    {
+      "id": "t1",
+      "participants": [
+        "u1",
+        "u2"
+      ],
+      "messages": [
+        {
+          "id": "m1",
+          "senderId": "u2",
+          "body": "On peut faire mardi soir ? Je propose 30 min anglais et 30 min Excel.",
+          "sentAt": "2026-04-26T18:42:00Z"
+        },
+        {
+          "id": "m2",
+          "senderId": "u1",
+          "body": "Parfait. Je prepare un tableau budget pour qu on travaille sur un cas concret.",
+          "sentAt": "2026-04-26T18:46:00Z"
+        }
+      ]
+    }
+  ]
+}
